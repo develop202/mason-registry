@@ -12,7 +12,7 @@ categories:
   - Runtime
 source:
   # renovate:datasource=github-tags
-  id: pkg:github/eclipse/lemminx-maven@0.12.0
+  id: pkg:github/eclipse/lemminx-maven@0.13.0
   build:
     run: |
       mvn clean package -DskipTests
