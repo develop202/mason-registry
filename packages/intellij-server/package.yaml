@@ -9,6 +9,7 @@ languages:
   - Java
 categories:
   - LSP
+
 source:
   # renovate:versioning=regex:^kotlin-lsp/v(?<major>\d+)\.(?<minor>\d+)\.(?<patch>\d+)$
   # renovate:datasource=github-releases
