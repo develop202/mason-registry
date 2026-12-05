@@ -1,0 +1,21 @@
+---
+name: phpantom_lsp
+description: |
+  A lightweight PHP language server with deep type intelligence — generics, Laravel support, and PHPStan annotations.
+  Written in Rust for fast startup and low memory use.
+homepage: https://github.com/PHPantom-dev/phpantom_lsp
+licenses:
+  - MIT
+languages:
+  - PHP
+categories:
+  - LSP
+
+source:
+  id: pkg:cargo/phpantom_lsp@1.1.0
+
+bin:
+  phpantom_lsp: "cargo:phpantom_lsp"
+
+neovim:
+  lspconfig: phpantom_lsp
