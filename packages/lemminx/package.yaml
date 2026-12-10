@@ -2,6 +2,7 @@
 name: lemminx
 description: XML Language Server.
 homepage: https://github.com/eclipse/lemminx
+
 licenses:
   - EPL-2.0
 languages:
