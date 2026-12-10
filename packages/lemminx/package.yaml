@@ -11,7 +11,7 @@ categories:
 
 source:
   # renovate:datasource=github-tags
-  id: pkg:generic/eclipse/lemminx@0.40.0
+  id: pkg:generic/eclipse/lemminx@0.40.1
   download:
     files:
       lemminx.jar: https://download.eclipse.org/lemminx/releases/{{version}}/org.eclipse.lemminx-uber.jar
