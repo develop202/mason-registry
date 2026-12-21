@@ -33,3 +33,4 @@ source:
     - target: win_arm64
       files:
         intellij-server.zip: https://download.jetbrains.com/language-server/intellij-server/{{ version | strip_prefix "kotlin-lsp/v" }}/intellij-server-{{ version | strip_prefix "kotlin-lsp/v" }}-aarch64.win.zip
+
